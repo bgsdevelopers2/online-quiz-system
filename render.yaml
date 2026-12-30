@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: online-quiz-system
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /login.php
+    envVars:
+      - key: CF_ACCOUNT_ID
+        value: f8fcd50e9943a75283fb7cd69d0b7c30
+      - key: CF_D1_DATABASE_ID
+        value: 845e2f65-921c-4ab0-9f53-9ad6df852bcc
+      - key: CF_D1_DATABASE_NAME
+        value: op
+      - key: CF_API_TOKEN
+        sync: false

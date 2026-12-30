@@ -1,0 +1,9 @@
+.git
+.env
+oq/.env
+.gitignore
+README.md
+oq/database/*.sql
+oq/exam.sql
+oq/readme.txt
+oq/online-quiz.PNG

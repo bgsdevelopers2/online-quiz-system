@@ -1,0 +1,4 @@
+.env
+oq/.env
+*.log
+.DS_Store
